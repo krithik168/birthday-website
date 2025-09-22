@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My dearest person 😘</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      text-align: center;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      margin: 0;
+      padding: 0;
+      color: #333;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+    h1 {
+      margin-top: 20px;
+      font-size: 48px;
+      color: #fff;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    }
+    #friend-name {
+      font-size: 48px;
+      color: yellow;
+      font-weight: bold;
+    }
+    button {
+      margin: 20px auto;
+      padding: 12px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 25px;
+      background: #ff4e50;
+      color: #fff;
+      cursor: pointer;
+      transition: background 0.3s;
+      display: block;
+    }
+    button:hover {
+      background: #fc913a;
+    }
+    #heroImage {
+      margin-top: 10px;
+      width: 300px;
+      border-radius: 15px;
+      animation: float 3s ease-in-out infinite;
+    }
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0); }
+    }
+    p.love {
+      margin: 30px auto;
+      max-width: 600px;
+      font-size: 18px;
+      color: #fff;
+      background: rgba(0,0,0,0.3);
+      padding: 15px 20px;
+      border-radius: 12px;
+      line-height: 1.6;
+    }
+
+    /* Surprise card */
+    #surprise {
+      display: none;
+      margin: 40px auto;
+      max-width: 750px;
+      background: #fff;
+      padding: 30px;
+      border-radius: 25px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+      text-align: center;
+      font-size: 18px;
+      line-height: 1.8;
+      position: relative;
+      opacity: 0;
+      transform: scale(0.7);
+      transition: all 0.6s ease-in-out;
+
+      /* Greeting card border */
+      border: 10px solid transparent;
+      border-image: linear-gradient(135deg, #ff4e50, #fc913a, #f9d423, #e65c00);
+      border-image-slice: 1;
+      background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+      background-size: cover;
+    }
+    #surprise.show {
+      display: block;
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    #surprise h2 {
+      color: #ff4e50;
+      margin-bottom: 20px;
+      font-family: 'Cursive', sans-serif;
+    }
+
+    .surprise-section {
+      margin: 25px 0;
+    }
+
+    .surprise-section img {
+      display: block;
+      margin: 15px auto;
+      width: 230px;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+    }
+
+    .divider {
+      margin: 20px auto;
+      font-size: 22px;
+      color: #ff4e50;
+    }
+
+    #surprise p {
+      text-align: justify;
+      margin: 10px auto;
+      max-width: 650px;
+    }
+
+    /* Heart animation */
+    .heart {
+      position: fixed;
+      bottom: -50px;
+      font-size: 24px;
+      color: red;
+      animation: rise 6s linear infinite;
+    }
+    @keyframes rise {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      50% { transform: translateY(-300px) scale(1.5); opacity: 0.7; }
+      100% { transform: translateY(-600px) scale(0.8); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <h1>
+    Happiest Birthday, <span id="friend-name">Tinyyyy</span>😘
+  </h1>
+
+  <button onclick="showSurprise()">Open Surprise 🎁</button>
+
+  <img id="heroImage" src="https://i.postimg.cc/BZw7jWvG/5fddfda0-5db1-47b6-babd-b263541f0d37.jpg" alt="Birthday Hero Image">
+
+  <p class="love">
+    On your special day, Tiny, I just want you to know how much you mean to me.
+    You bring light, laughter, and happiness into my world every single day.
+    May this birthday remind you of how loved you truly are, and may all your dreams
+    shine brighter than the sad things you’ve gone through. ❤️
+  </p>
+
+  <!-- Surprise card -->
+  <div id="surprise">
+    <h2> A Letter from My Heart 💌</h2>
+
+    <div class="surprise-section">
+      <p>
+        My dearest Tiny,
+        Today is not just a day on the calendar it’s a reminder of how lucky I am to have you, and how lucky I am to call you my girl. Every smile of yours makes me feel so happy, and your every laugh is a memory that stays in my heart forever.
+      </p>
+      <img src="https://i.postimg.cc/5NPJcJ1R/Whats-App-Image-2025-09-19-at-1-15-32-PM.jpg" alt="Memory 1">
+    </div>
+
+    <div class="divider">✨💖✨</div>
+
+    <div class="surprise-section">
+      <p>
+        I look forward to all the meets up and the time we spent together and memories yet to come. No matter where life takes us, I know our bond will remain strong and unbreakable. You are not just my friend, you are family by choice. You’re like my favorite song I never get tired of ,and like my hotwheels which I never get bored looking at
+      </p>
+      <img src="https://i.postimg.cc/G2jNkPm5/Whats-App-Image-2025-09-19-at-1-15-32-PM-1.jpg" alt="Memory 2">
+    </div>
+
+    <div class="divider">✨🌹✨</div>
+
+    <div class="surprise-section">
+      <p>
+        Every time I see you smile, I feel happy for no reason. Even when we’re apart, I imagine the time we spent together and satisfy my mind. Honestly, I just really, really like you—more than I ever thought I would.
+        Happiest Birthday, my dear Tiny. You are always my favorite girl. ❤️
+      </p>
+      <img src="https://i.postimg.cc/637GwL1G/Whats-App-Image-2025-09-19-at-1-15-32-PM-2.jpg" alt="Memory 3">
+    </div>
+  </div>
+
+  <script>
+    function showSurprise() {
+      const card = document.getElementById("surprise");
+      card.style.display = "block";
+      setTimeout(() => {
+        card.classList.add("show");
+        card.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, 10);
+    }
+
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.className = "heart";
+      heart.innerHTML = "❤️";
+      heart.style.left = Math.random() * window.innerWidth + "px";
+      heart.style.animationDuration = (4 + Math.random() * 3) + "s";
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 6000);
+    }
+
+    setInterval(createHeart, 800);
+  </script>
+</body>
+</html>
